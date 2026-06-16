@@ -1,0 +1,58 @@
+:root{
+    --yel:rgb(253, 191, 20);
+    --gr:rgb(43, 49, 57);
+    --wh:rgb(227, 230, 230);
+}
+body{
+    background-color: var(--wh);
+}
+
+.margin-custom{
+    margin-top: 100px;
+}
+/* NAVBAR */
+.navbar{
+    background-color: var(--gr);
+    
+}
+.nav-link{
+    color: whitesmoke;
+    font-weight: 500;
+}
+
+.logo{
+    height: 75px;
+    margin-left: 10px;
+}
+
+
+/* HEADER */
+
+header{
+    height: 100vh;
+    background-image: linear-gradient(rgba(50,50,50,0.2),rgba(50,50,50,0.2)),url(/public/media/header.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.title{
+    margin-top: 100px;
+    font-weight: bold;
+    font-size: 150px;
+    color: var(--yel);
+}
+
+/* CREATE */
+.form{
+    background-color: var(--gr);
+    color: var(--yel);
+    border-radius: 30px;
+    padding: 30px;
+}
+.btn-custom{
+    background-color: var(--yel);
+    color: var(--gr);
+    font-weight: 500;
+}
+.btn-custom:hover{
+    background-color: rgb(211, 158, 12);
+}
